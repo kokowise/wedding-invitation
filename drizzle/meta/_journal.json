@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1773733249374,
+      "tag": "0000_shocking_randall_flagg",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1773733389026,
+      "tag": "0001_military_adam_destine",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1773733418789,
+      "tag": "0002_sparkling_ronan",
+      "breakpoints": true
+    }
+  ]
+}

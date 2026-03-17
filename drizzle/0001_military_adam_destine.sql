@@ -1,0 +1,80 @@
+CREATE TABLE `invitations` (
+	`id` int AUTO_INCREMENT NOT NULL,
+	`userId` int NOT NULL,
+	`slug` varchar(128) NOT NULL,
+	`templateId` varchar(32) NOT NULL DEFAULT 'template1',
+	`groomName` varchar(128) NOT NULL,
+	`brideName` varchar(128) NOT NULL,
+	`groomParents` text,
+	`brideParents` text,
+	`groomTitle` text,
+	`brideTitle` text,
+	`weddingDate` varchar(32) NOT NULL,
+	`weddingTime` varchar(32) NOT NULL,
+	`venueName` varchar(256) NOT NULL,
+	`venueAddress` text NOT NULL,
+	`venueMapLat` decimal(10,7),
+	`venueMapLng` decimal(10,7),
+	`venueMapUrl` text,
+	`themeColor` varchar(32) DEFAULT 'rose',
+	`customColor` varchar(16),
+	`emoji` varchar(64) DEFAULT '❤️',
+	`animationStyle` varchar(32) DEFAULT 'hearts',
+	`animationSpeed` varchar(16) DEFAULT 'medium',
+	`animationDensity` varchar(16) DEFAULT 'medium',
+	`musicUrl` text,
+	`musicName` varchar(128),
+	`photos` json DEFAULT ('[]'),
+	`coverMessage` text,
+	`invitationText` text,
+	`isPublished` boolean DEFAULT false,
+	`isActive` boolean DEFAULT true,
+	`createdAt` timestamp NOT NULL DEFAULT (now()),
+	`updatedAt` timestamp NOT NULL DEFAULT (now()) ON UPDATE CURRENT_TIMESTAMP,
+	CONSTRAINT `invitations_id` PRIMARY KEY(`id`),
+	CONSTRAINT `invitations_slug_unique` UNIQUE(`slug`)
+);
+--> statement-breakpoint
+CREATE TABLE `orders` (
+	`id` int AUTO_INCREMENT NOT NULL,
+	`invitationId` int,
+	`customerName` varchar(128) NOT NULL,
+	`customerPhone` varchar(32) NOT NULL,
+	`customerViber` varchar(64),
+	`customerTelegram` varchar(64),
+	`templateId` varchar(32) NOT NULL,
+	`packageType` varchar(32) DEFAULT 'standard',
+	`status` enum('pending','approved','rejected','completed') NOT NULL DEFAULT 'pending',
+	`adminNote` text,
+	`price` decimal(10,2),
+	`currency` varchar(8) DEFAULT 'MMK',
+	`groomName` varchar(128),
+	`brideName` varchar(128),
+	`weddingDate` varchar(32),
+	`specialRequests` text,
+	`createdAt` timestamp NOT NULL DEFAULT (now()),
+	`updatedAt` timestamp NOT NULL DEFAULT (now()) ON UPDATE CURRENT_TIMESTAMP,
+	CONSTRAINT `orders_id` PRIMARY KEY(`id`)
+);
+--> statement-breakpoint
+CREATE TABLE `qr_codes` (
+	`id` int AUTO_INCREMENT NOT NULL,
+	`invitationId` int NOT NULL,
+	`qrUrl` text NOT NULL,
+	`backgroundImageUrl` text,
+	`style` varchar(32) DEFAULT 'classic',
+	`createdAt` timestamp NOT NULL DEFAULT (now()),
+	CONSTRAINT `qr_codes_id` PRIMARY KEY(`id`)
+);
+--> statement-breakpoint
+CREATE TABLE `rsvp_responses` (
+	`id` int AUTO_INCREMENT NOT NULL,
+	`invitationId` int NOT NULL,
+	`guestName` varchar(128) NOT NULL,
+	`guestPhone` varchar(32),
+	`attending` boolean NOT NULL,
+	`message` text,
+	`numberOfGuests` int DEFAULT 1,
+	`createdAt` timestamp NOT NULL DEFAULT (now()),
+	CONSTRAINT `rsvp_responses_id` PRIMARY KEY(`id`)
+);

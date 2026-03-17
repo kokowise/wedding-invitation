@@ -1,0 +1,266 @@
+{
+  "query": "DESCRIBE invitations;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway04.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 3Yss125sKPXiyN1.root --database 3M7eajgCRzSrW2uBqzCiMw --execute DESCRIBE invitations;",
+  "rows": [
+    {
+      "Field": "id",
+      "Type": "int",
+      "Null": "NO",
+      "Key": "PRI",
+      "Default": "NULL",
+      "Extra": "auto_increment"
+    },
+    {
+      "Field": "userId",
+      "Type": "int",
+      "Null": "NO",
+      "Key": "",
+      "Default": "NULL",
+      "Extra": ""
+    },
+    {
+      "Field": "slug",
+      "Type": "varchar(128)",
+      "Null": "NO",
+      "Key": "UNI",
+      "Default": "NULL",
+      "Extra": ""
+    },
+    {
+      "Field": "templateId",
+      "Type": "varchar(32)",
+      "Null": "NO",
+      "Key": "",
+      "Default": "template1",
+      "Extra": ""
+    },
+    {
+      "Field": "groomName",
+      "Type": "varchar(128)",
+      "Null": "NO",
+      "Key": "",
+      "Default": "NULL",
+      "Extra": ""
+    },
+    {
+      "Field": "brideName",
+      "Type": "varchar(128)",
+      "Null": "NO",
+      "Key": "",
+      "Default": "NULL",
+      "Extra": ""
+    },
+    {
+      "Field": "groomParents",
+      "Type": "text",
+      "Null": "YES",
+      "Key": "",
+      "Default": "NULL",
+      "Extra": ""
+    },
+    {
+      "Field": "brideParents",
+      "Type": "text",
+      "Null": "YES",
+      "Key": "",
+      "Default": "NULL",
+      "Extra": ""
+    },
+    {
+      "Field": "groomTitle",
+      "Type": "text",
+      "Null": "YES",
+      "Key": "",
+      "Default": "NULL",
+      "Extra": ""
+    },
+    {
+      "Field": "brideTitle",
+      "Type": "text",
+      "Null": "YES",
+      "Key": "",
+      "Default": "NULL",
+      "Extra": ""
+    },
+    {
+      "Field": "weddingDate",
+      "Type": "varchar(32)",
+      "Null": "NO",
+      "Key": "",
+      "Default": "NULL",
+      "Extra": ""
+    },
+    {
+      "Field": "weddingTime",
+      "Type": "varchar(32)",
+      "Null": "NO",
+      "Key": "",
+      "Default": "NULL",
+      "Extra": ""
+    },
+    {
+      "Field": "venueName",
+      "Type": "varchar(256)",
+      "Null": "NO",
+      "Key": "",
+      "Default": "NULL",
+      "Extra": ""
+    },
+    {
+      "Field": "venueAddress",
+      "Type": "text",
+      "Null": "NO",
+      "Key": "",
+      "Default": "NULL",
+      "Extra": ""
+    },
+    {
+      "Field": "venueMapLat",
+      "Type": "decimal(10,7)",
+      "Null": "YES",
+      "Key": "",
+      "Default": "NULL",
+      "Extra": ""
+    },
+    {
+      "Field": "venueMapLng",
+      "Type": "decimal(10,7)",
+      "Null": "YES",
+      "Key": "",
+      "Default": "NULL",
+      "Extra": ""
+    },
+    {
+      "Field": "venueMapUrl",
+      "Type": "text",
+      "Null": "YES",
+      "Key": "",
+      "Default": "NULL",
+      "Extra": ""
+    },
+    {
+      "Field": "themeColor",
+      "Type": "varchar(32)",
+      "Null": "YES",
+      "Key": "",
+      "Default": "rose",
+      "Extra": ""
+    },
+    {
+      "Field": "customColor",
+      "Type": "varchar(16)",
+      "Null": "YES",
+      "Key": "",
+      "Default": "NULL",
+      "Extra": ""
+    },
+    {
+      "Field": "emoji",
+      "Type": "varchar(64)",
+      "Null": "YES",
+      "Key": "",
+      "Default": "❤️",
+      "Extra": ""
+    },
+    {
+      "Field": "animationStyle",
+      "Type": "varchar(32)",
+      "Null": "YES",
+      "Key": "",
+      "Default": "hearts",
+      "Extra": ""
+    },
+    {
+      "Field": "animationSpeed",
+      "Type": "varchar(16)",
+      "Null": "YES",
+      "Key": "",
+      "Default": "medium",
+      "Extra": ""
+    },
+    {
+      "Field": "animationDensity",
+      "Type": "varchar(16)",
+      "Null": "YES",
+      "Key": "",
+      "Default": "medium",
+      "Extra": ""
+    },
+    {
+      "Field": "musicUrl",
+      "Type": "text",
+      "Null": "YES",
+      "Key": "",
+      "Default": "NULL",
+      "Extra": ""
+    },
+    {
+      "Field": "musicName",
+      "Type": "varchar(128)",
+      "Null": "YES",
+      "Key": "",
+      "Default": "NULL",
+      "Extra": ""
+    },
+    {
+      "Field": "photos",
+      "Type": "json",
+      "Null": "YES",
+      "Key": "",
+      "Default": "NULL",
+      "Extra": ""
+    },
+    {
+      "Field": "coverMessage",
+      "Type": "text",
+      "Null": "YES",
+      "Key": "",
+      "Default": "NULL",
+      "Extra": ""
+    },
+    {
+      "Field": "invitationText",
+      "Type": "text",
+      "Null": "YES",
+      "Key": "",
+      "Default": "NULL",
+      "Extra": ""
+    },
+    {
+      "Field": "isPublished",
+      "Type": "tinyint(1)",
+      "Null": "YES",
+      "Key": "",
+      "Default": "0",
+      "Extra": ""
+    },
+    {
+      "Field": "isActive",
+      "Type": "tinyint(1)",
+      "Null": "YES",
+      "Key": "",
+      "Default": "1",
+      "Extra": ""
+    },
+    {
+      "Field": "createdAt",
+      "Type": "timestamp",
+      "Null": "NO",
+      "Key": "",
+      "Default": "CURRENT_TIMESTAMP",
+      "Extra": ""
+    },
+    {
+      "Field": "updatedAt",
+      "Type": "timestamp",
+      "Null": "NO",
+      "Key": "",
+      "Default": "CURRENT_TIMESTAMP",
+      "Extra": "DEFAULT_GENERATED on update CURRENT_TIMESTAMP"
+    }
+  ],
+  "messages": [],
+  "stdout": "Field\tType\tNull\tKey\tDefault\tExtra\nid\tint\tNO\tPRI\tNULL\tauto_increment\nuserId\tint\tNO\t\tNULL\t\nslug\tvarchar(128)\tNO\tUNI\tNULL\t\ntemplateId\tvarchar(32)\tNO\t\ttemplate1\t\ngroomName\tvarchar(128)\tNO\t\tNULL\t\nbrideName\tvarchar(128)\tNO\t\tNULL\t\ngroomParents\ttext\tYES\t\tNULL\t\nbrideParents\ttext\tYES\t\tNULL\t\ngroomTitle\ttext\tYES\t\tNULL\t\nbrideTitle\ttext\tYES\t\tNULL\t\nweddingDate\tvarchar(32)\tNO\t\tNULL\t\nweddingTime\tvarchar(32)\tNO\t\tNULL\t\nvenueName\tvarchar(256)\tNO\t\tNULL\t\nvenueAddress\ttext\tNO\t\tNULL\t\nvenueMapLat\tdecimal(10,7)\tYES\t\tNULL\t\nvenueMapLng\tdecimal(10,7)\tYES\t\tNULL\t\nvenueMapUrl\ttext\tYES\t\tNULL\t\nthemeColor\tvarchar(32)\tYES\t\trose\t\ncustomColor\tvarchar(16)\tYES\t\tNULL\t\nemoji\tvarchar(64)\tYES\t\t❤️\t\nanimationStyle\tvarchar(32)\tYES\t\thearts\t\nanimationSpeed\tvarchar(16)\tYES\t\tmedium\t\nanimationDensity\tvarchar(16)\tYES\t\tmedium\t\nmusicUrl\ttext\tYES\t\tNULL\t\nmusicName\tvarchar(128)\tYES\t\tNULL\t\nphotos\tjson\tYES\t\tNULL\t\ncoverMessage\ttext\tYES\t\tNULL\t\ninvitationText\ttext\tYES\t\tNULL\t\nisPublished\ttinyint(1)\tYES\t\t0\t\nisActive\ttinyint(1)\tYES\t\t1\t\ncreatedAt\ttimestamp\tNO\t\tCURRENT_TIMESTAMP\t\nupdatedAt\ttimestamp\tNO\t\tCURRENT_TIMESTAMP\tDEFAULT_GENERATED on update CURRENT_TIMESTAMP\n",
+  "stderr": "",
+  "execution_time_ms": 345
+}
